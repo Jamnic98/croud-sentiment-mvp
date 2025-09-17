@@ -1,0 +1,14 @@
+[project]
+name = "croud"
+version = "0.1.0"
+description = "MVP tool for sentiment analysis of social media comments (Instagram, YouTube, TikTok). Includes basic preprocessing and VADER-based scoring."
+requires-python = ">=3.12"
+dependencies = [
+    "pytest>=8.4.2",
+    "vadersentiment>=3.3.2",
+]
+
+[tool.pytest.ini_options]
+pythonpath = [
+  "."
+]
